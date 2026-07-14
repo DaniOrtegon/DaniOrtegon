@@ -22,7 +22,8 @@
 ### 🛠️ Stack técnico
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=aws,kubernetes,docker,terraform,linux,git,githubactions,mariadb,redis,wordpress" />
+  <img src="https://skillicons.dev/icons?i=aws,kubernetes,docker,terraform,linux,git,githubactions,prometheus,grafana" 
+    />
 </p>
 
 ---
