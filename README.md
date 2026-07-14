@@ -37,7 +37,7 @@ Stack HA de WordPress sobre Kubernetes (Minikube): MariaDB en alta disponibilida
 #### 🔹 [KubeNet → AWS](https://github.com/DaniOrtegon/KubeNet---AWS)
 Evolución de KubeNet hacia una infraestructura en AWS gestionada con Terraform. En desarrollo activo: módulo de VPC y siguientes fases de red y compute.
 
-#### 🔹 CloudBoard (https://github.com/DaniOrtegon/ClouBoard)
+#### 🔹 [CloudBoard] (https://github.com/DaniOrtegon/CloudBoard)
 Arquitectura serverless en AWS: EC2, RDS, Lambda, API Gateway y Security Groups, con foco en diseño seguro de red entre capas.
 
 ---
