@@ -22,7 +22,7 @@
 ### 🛠️ Stack técnico
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=aws,kubernetes,docker,terraform,linux,git,githubactions,bash,mysql,redis,python" />
+  <img src="https://skillicons.dev/icons?i=aws,kubernetes,docker,terraform,linux,git,githubactions,mariadb,redis,wordpress" />
 </p>
 
 ---
@@ -36,24 +36,13 @@ Stack HA de WordPress sobre Kubernetes (Minikube): MariaDB en alta disponibilida
 #### 🔹 [KubeNet → AWS](https://github.com/DaniOrtegon/KubeNet---AWS)
 Evolución de KubeNet hacia una infraestructura en AWS gestionada con Terraform. En desarrollo activo: módulo de VPC y siguientes fases de red y compute.
 
-#### 🔹 CloudBoard
+#### 🔹 CloudBoard (https://github.com/DaniOrtegon/ClouBoard)
 Arquitectura serverless en AWS: EC2, RDS, Lambda, API Gateway y Security Groups, con foco en diseño seguro de red entre capas.
-
----
-
-### 📊 GitHub Stats
-
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DaniOrtegon&show_icons=true&theme=default&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DaniOrtegon&layout=compact&hide_border=true" />
-</p>
 
 ---
 
 ### 🌐 Idiomas
 
-`Castellano` (nativo) · `Català` (C1) · `English` (B2 Cambridge)
+`Castellano` (nativo) · `Català` (NATIVO) · `English` (B2 Cambridge)
 
 ---
-
-<p align="center"><i>Progreso visible, autonomía financiera y calidad de vida — sin prisa pero sin pausa.</i></p>
