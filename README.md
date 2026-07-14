@@ -1,5 +1,5 @@
 <h1 align="center">¡Hola! Soy Daniel Ortegón 👋</h1>
-<h3 align="center">Cloud / DevOps Engineer en formación · Camino a Solutions Architect</h3>
+<h3 align="center">Cloud / DevOps Engineer en formación </h3>
 
 <p align="center">
   <a href="www.linkedin.com/in/daniel-ortegón-llamas-b92642365"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
