@@ -44,6 +44,6 @@ Arquitectura serverless en AWS: EC2, RDS, Lambda, API Gateway y Security Groups,
 
 ### 🌐 Idiomas
 
-`Castellano` (nativo) · `Català` (NATIVO) · `English` (B2 Cambridge)
+`Castellano` (nativo) · `Català` (nativo) · `English` (B2 Cambridge)
 
 ---
