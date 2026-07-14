@@ -10,13 +10,7 @@
 
 ### 🧭 Sobre mí
 
-- 💼 Actualmente en **Ayesa**, dando soporte IT en la Diputació de Barcelona, mientras construyo mi camino hacia Cloud/DevOps.
-- 🎓 Graduado del **CFGS ASIX** (2026).
-- 🔭 Trabajando en **KubeNet → AWS**, migrando mi stack de Kubernetes a infraestructura AWS con Terraform, módulo a módulo.
-- 🌱 Preparándome para la certificación **AWS SAA-C03**, cursando además **MS-900** e **ITIL v4**.
-- 🎯 Mi objetivo a medio plazo: **Cloud/Solutions Architect** — me atrae el diseño de arquitectura y la toma de decisiones técnicas tanto como el trabajo con cliente.
-- ⚡ Filosofía de trabajo: entender cada bloque de código antes de usarlo, nada de copiar-pegar sin saber por qué funciona.
-
+Vengo del soporte IT y mi objetivo actual es entrar en un puesto de DevOps/Cloud. Para eso me formo cada día y desarrollo mis propios proyectos: de momento tengo dos finalizados, KubeNet (despliegue de WordPress en alta disponibilidad sobre Kubernetes) y CloudBoard (aplicación serverless en AWS). Ahora mismo estoy migrando KubeNet a AWS con EKS y Terraform, para seguir aprendiendo Kubernetes en cloud y consolidar Infraestructura como Código.
 ---
 
 ### 🛠️ Stack técnico
