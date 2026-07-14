@@ -2,7 +2,7 @@
 <h3 align="center">Cloud / DevOps Engineer en formación · Camino a Solutions Architect</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/daniortegonllamas/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="www.linkedin.com/in/daniel-ortegón-llamas-b92642365"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://daniortegon.github.io/portfolio"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 </p>
 
