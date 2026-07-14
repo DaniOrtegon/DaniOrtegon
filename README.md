@@ -10,7 +10,8 @@
 
 ### 🧭 Sobre mí
 
-Vengo del soporte IT y mi objetivo actual es entrar en un puesto de DevOps/Cloud. Para eso me formo cada día y desarrollo mis propios proyectos: de momento tengo dos finalizados, KubeNet (despliegue de WordPress en alta disponibilidad sobre Kubernetes) y CloudBoard (aplicación serverless en AWS). Ahora mismo estoy migrando KubeNet a AWS con EKS y Terraform, para seguir aprendiendo Kubernetes en cloud y consolidar Infraestructura como Código.
+Vengo del soporte IT y mi objetivo actual es entrar en un puesto de DevOps/Cloud. Para eso me formo cada día y desarrollo mis propios proyectos: de momento tengo dos finalizados, **KubeNet** (despliegue de WordPress en alta disponibilidad sobre Kubernetes) y **CloudBoard** (aplicación serverless en AWS). Ahora mismo estoy migrando KubeNet a AWS con EKS y Terraform, para seguir aprendiendo Kubernetes en cloud y consolidar Infraestructura como Código.
+
 ---
 
 ### 🛠️ Stack técnico
